@@ -1,0 +1,11 @@
+{
+  "name": "nauvis-grace",
+  "version": "1.0.0",
+  "title": "Nauvis Grace Period",
+  "author": "NineToe",
+  "factorio_version": "2.1",
+  "dependencies": [
+    "base >= 2.1.0"
+  ],
+  "description": "Configurable temporary peaceful mode on Nauvis only."
+}
