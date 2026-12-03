@@ -1,6 +1,6 @@
 # Nauvis Grace Period
 
-**Author:** NineToe (a.k.a PacketSpike) | **Version:** 1.0.0 | **Factorio:** 2.1
+**Author:** NineToe (a.k.a PacketSpike) | **Version:** 1.0.1 | **Factorio:** 2.1
 
 A configurable grace period on Nauvis so you can focus on building your factory before normal enemy attacks begin.
 
